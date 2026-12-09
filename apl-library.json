@@ -1,20 +1,20 @@
 {
-  "name": "imgtool",
-  "package": "imgtool",
-  "version": "1.0.0",
-  "title": "مكتبة imgtool — مكتبة imgtool للغة APL للغة APL",
-  "description": "مكتبة imgtool للغة APL. كلمات عربية للغة APL تلف حزمة imgtool.",
-  "entry": "imgtool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "imgtool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "imgtool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-imgtool"
+ "name": "imgtool",
+ "package": "imgtool",
+ "version": "1.0.0",
+ "title": "مكتبة imgtool للغة APL",
+ "description": "مكتبة imgtool للغة APL. كلمات عربية للغة APL تلف حزمة imgtool.",
+ "entry": "imgtool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "imgtool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "imgtool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-imgtool"
 }
