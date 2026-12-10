@@ -3,7 +3,7 @@
  "package": "imgtool",
  "version": "1.0.0",
  "title": "مكتبة imgtool للغة APL",
- "description": "مكتبة imgtool للغة APL. كلمات عربية للغة APL تلف حزمة imgtool.",
+ "description": "توقيع صور MCUboot وإدارة مفاتيحها بأسماء عربية: سجلات الإقلاع ومعلومات الصورة.",
  "entry": "imgtool_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
