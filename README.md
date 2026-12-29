@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة imgtool للغة APL
 
 مكتبة imgtool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `imgtool`.
